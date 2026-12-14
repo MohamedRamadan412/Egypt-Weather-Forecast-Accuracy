@@ -52,7 +52,6 @@ gold/           Star schema and load procedure
 powerbi/        Power BI report (.pbix)
 docs/           Data model, technical documentation (PDF), images
 presentation/   Project slides
-src/            Monitoring metrics (design phase)
 ```
 
 ## How to run
@@ -131,7 +130,6 @@ Choose a governorate and a day to see the actual temperature, every forecast mad
 3. [Gold layer](docs/3-gold-layer.pdf)
 4. [Power BI dashboard](docs/4-power-bi-dashboard.pdf)
 5. [Presentation](presentation/Egypt-Weather-Forecast-Accuracy.pptx)
-6. [Monitoring design](monitoring-design.md): an early plan, not implemented in this pipeline
 
 ## Team
 
