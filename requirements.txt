@@ -1,0 +1,8 @@
+requests
+tzdata
+numpy
+pandas
+pyarrow
+azure-core
+azure-identity
+azure-storage-file-datalake
